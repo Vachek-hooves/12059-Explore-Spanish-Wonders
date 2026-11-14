@@ -1,0 +1,559 @@
+[
+  {
+    "id": "the-doors-of-spain",
+    "title": "The Doors of Spain",
+    "category": "ARCHITECTURE",
+    "difficulty": "Easy",
+    "photos_required": "4",
+    "body": [
+      "Behind every beautiful Spanish doorway lies a story. Discover four distinctive entrances, from colorful village doors to grand historic gateways, and capture the architectural details that make each one unique.",
+      "How to complete it",
+      "Explore a historic neighborhood or traditional village.",
+      "Look for wooden doors, decorated entrances, or unusual doorframes.",
+      "Pay attention to handles, arches, colors, and surrounding stonework.",
+      "Photograph four different doors from interesting perspectives.",
+      "REQUIREMENTS",
+      "4 photos featuring different doors.",
+      "At least one door must have decorative architectural details.",
+      "One photo must show the entire entrance."
+    ]
+  },
+  {
+    "id": "framed-by-history",
+    "title": "Framed by History",
+    "category": "ARCHITECTURE",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Spain's historic buildings are filled with spectacular arches and passageways. Use these architectural features as natural frames to capture another beautiful scene beyond them.",
+      "How to complete it",
+      "Find an archway in a historic street, palace courtyard, or public square.",
+      "Position yourself so that the arch frames a distant building, landscape, or street.",
+      "Experiment with symmetry and perspective.",
+      "Capture three different compositions.",
+      "REQUIREMENTS",
+      "3 photos featuring architectural frames.",
+      "Each photo must show a different scene through an arch.",
+      "At least one image must have a clearly symmetrical composition."
+    ]
+  },
+  {
+    "id": "mediterranean-blues",
+    "title": "Mediterranean Blues",
+    "category": "COASTAL DISCOVERIES",
+    "difficulty": "Easy",
+    "photos_required": "3",
+    "body": [
+      "From brilliant turquoise coves to deep-blue fishing harbors, Spain's coastline is full of beautiful shades of blue. Create a small photographic collection celebrating the colors of the sea.",
+      "How to complete it",
+      "Visit a beach, harbor, or coastal viewpoint.",
+      "Find areas where the water displays different blue tones.",
+      "Photograph the sea from several perspectives.",
+      "REQUIREMENTS",
+      "3 coastal photographs.",
+      "At least two visibly different shades of blue.",
+      "One photo must include the shoreline."
+    ]
+  },
+  {
+    "id": "the-secret-courtyard",
+    "title": "The Secret Courtyard",
+    "category": "HIDDEN GEMS",
+    "difficulty": "Medium",
+    "photos_required": "2",
+    "body": [
+      "Some of Spain's most beautiful spaces are hidden behind ordinary façades. Discover a publicly accessible courtyard where plants, fountains, traditional ceramics, or historic architecture create a peaceful atmosphere.",
+      "How to complete it",
+      "Explore historic neighborhoods, cultural buildings, or gardens open to visitors.",
+      "Look for a courtyard featuring interesting architectural or natural details.",
+      "Photograph the entire courtyard.",
+      "Capture a smaller detail that makes the space special.",
+      "REQUIREMENTS",
+      "2 photographs of the same courtyard.",
+      "One wide-angle composition.",
+      "One close-up of a decorative or natural feature.",
+      "The courtyard must be publicly accessible or visited with permission."
+    ]
+  },
+  {
+    "id": "spanish-balcony-stories",
+    "title": "Spanish Balcony Stories",
+    "category": "STREET PHOTOGRAPHY",
+    "difficulty": "Easy",
+    "photos_required": "4",
+    "body": [
+      "Wrought-iron railings, colorful flowerpots, wooden shutters, and traditional façades give Spanish balconies their distinctive charm. Find four balconies that reveal the personality of different streets.",
+      "How to complete it",
+      "Walk through a historic district or residential neighborhood.",
+      "Look above street level for interesting balconies.",
+      "Find examples with different colors, shapes, or decorative elements.",
+      "Photograph each balcony without entering private property.",
+      "REQUIREMENTS",
+      "4 different balconies.",
+      "At least one balcony decorated with flowers.",
+      "At least one photograph showing part of the surrounding façade."
+    ]
+  },
+  {
+    "id": "a-taste-of-spain",
+    "title": "A Taste of Spain",
+    "category": "FOOD & TRADITIONS",
+    "difficulty": "Easy",
+    "photos_required": "3",
+    "body": [
+      "Discover Spanish cuisine through your camera. From traditional tapas to regional desserts, create a colorful collection of three authentic dishes that represent the country's culinary diversity.",
+      "How to complete it",
+      "Visit a local restaurant, café, bakery, or food market.",
+      "Choose three different traditional Spanish dishes.",
+      "Arrange each dish naturally for a clear photograph.",
+      "Capture the colors, ingredients, and presentation.",
+      "REQUIREMENTS",
+      "3 photographs of different Spanish dishes.",
+      "At least one savory dish.",
+      "At least one traditional dessert or sweet.",
+      "Food must be clearly visible in every photograph."
+    ]
+  },
+  {
+    "id": "stairways-to-somewhere",
+    "title": "Stairways to Somewhere",
+    "category": "ARCHITECTURE",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Winding staircases, colorful ceramic steps, and narrow medieval passages can turn an ordinary walk into a visual adventure. Discover three stairways that lead the eye toward something unexpected.",
+      "How to complete it",
+      "Explore an old town, public garden, or historic monument.",
+      "Find staircases with interesting geometry, materials, or surroundings.",
+      "Experiment with photographing from the bottom or top of the steps.",
+      "Capture three distinct stairway compositions.",
+      "REQUIREMENTS",
+      "3 photographs of different stairways.",
+      "One image must emphasize repeating steps or geometric lines.",
+      "One staircase must include an interesting architectural feature."
+    ]
+  },
+  {
+    "id": "nature-s-perfect-frame",
+    "title": "Nature's Perfect Frame",
+    "category": "NATURE",
+    "difficulty": "Medium",
+    "photos_required": "2",
+    "body": [
+      "Sometimes the most beautiful view is discovered through the branches of a tree, an opening between rocks, or an arch formed by natural vegetation. Find a landscape that feels like a picture framed by nature.",
+      "How to complete it",
+      "Visit a scenic walking route, park, or natural viewpoint.",
+      "Look for trees, rocks, or vegetation that create a natural frame.",
+      "Position the main landscape inside this frame.",
+      "Capture two different perspectives.",
+      "REQUIREMENTS",
+      "2 photographs featuring natural frames.",
+      "One composition must frame a distant landscape.",
+      "Both photographs must use natural elements as the frame."
+    ]
+  },
+  {
+    "id": "colorful-spanish-streets",
+    "title": "Colorful Spanish Streets",
+    "category": "STREET PHOTOGRAPHY",
+    "difficulty": "Easy",
+    "photos_required": "5",
+    "body": [
+      "From bright Andalusian flowerpots to vibrant Mediterranean façades, Spanish streets are full of color. Find five different color combinations that transform ordinary urban details into memorable photographs.",
+      "How to complete it",
+      "Walk through a colorful neighborhood or traditional village.",
+      "Search for painted walls, shutters, flowers, tiles, and decorative objects.",
+      "Choose five distinct color combinations.",
+      "Compose each photograph around its strongest colors.",
+      "Create a visually varied collection.",
+      "REQUIREMENTS",
+      "5 photographs with different dominant color combinations.",
+      "At least one image featuring flowers.",
+      "At least one photograph highlighting architectural details.",
+      "No artificial recoloring is required."
+    ]
+  },
+  {
+    "id": "reflections-of-spain",
+    "title": "Reflections of Spain",
+    "category": "CREATIVE PHOTOGRAPHY",
+    "difficulty": "Hard",
+    "photos_required": "3",
+    "body": [
+      "See Spain from an entirely different perspective by capturing its reflections. Historic buildings, quiet streets, and natural landscapes can become extraordinary compositions when viewed through water or glass.",
+      "How to complete it",
+      "Find a reflective surface such as a fountain, pond, window, or puddle.",
+      "Look for an interesting subject reflected in the surface.",
+      "Adjust your camera angle to make the reflection the main visual element.",
+      "Experiment with symmetry or an unusual perspective.",
+      "Photograph three different reflections.",
+      "REQUIREMENTS",
+      "3 reflection photographs.",
+      "At least one architectural reflection.",
+      "At least one natural reflection.",
+      "The reflected subject must be recognizable."
+    ]
+  },
+  {
+    "id": "the-white-villages",
+    "title": "The White Villages",
+    "category": "HIDDEN GEMS",
+    "difficulty": "Medium",
+    "photos_required": "4",
+    "body": [
+      "Explore the timeless charm of Spain's whitewashed villages. Narrow streets, bright façades, terracotta roofs, and colorful flowers create beautiful contrasts against mountains and blue skies.",
+      "How to complete it",
+      "Visit a traditional village with whitewashed architecture.",
+      "Find a street featuring characteristic white façades.",
+      "Capture a close-up of a doorway, flowerpot, or decorative feature.",
+      "Find a viewpoint overlooking the village.",
+      "Photograph a detail that best represents the local atmosphere.",
+      "REQUIREMENTS",
+      "4 photographs taken in a whitewashed village.",
+      "One panoramic or elevated village view.",
+      "One architectural detail.",
+      "One narrow street composition."
+    ]
+  },
+  {
+    "id": "the-golden-hour-hunt",
+    "title": "The Golden Hour Hunt",
+    "category": "CREATIVE PHOTOGRAPHY",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Discover how warm sunlight transforms Spanish landscapes and architecture. Capture the magical atmosphere created when the sun sits low on the horizon and ordinary scenes become filled with soft golden tones.",
+      "How to complete it",
+      "Choose a scenic location before sunset or shortly after sunrise.",
+      "Find buildings, landscapes, or natural elements illuminated by low-angle sunlight.",
+      "Experiment with shadows and warm highlights.",
+      "Capture three compositions showing the golden-hour atmosphere.",
+      "REQUIREMENTS",
+      "3 photographs taken during golden hour.",
+      "One wide landscape or cityscape.",
+      "One close-up highlighting warm natural light."
+    ]
+  },
+  {
+    "id": "market-of-colors",
+    "title": "Market of Colors",
+    "category": "FOOD & TRADITIONS",
+    "difficulty": "Easy",
+    "photos_required": "4",
+    "body": [
+      "Spanish markets are full of beautiful textures, fresh ingredients, and regional specialties. Capture the atmosphere of a traditional market by focusing on the colors and details that make it unique.",
+      "How to complete it",
+      "Visit a traditional food market.",
+      "Find colorful displays of fruits, vegetables, or other local products.",
+      "Photograph different product arrangements.",
+      "Capture one detail that represents the market's character.",
+      "REQUIREMENTS",
+      "4 market photographs.",
+      "At least two different food categories.",
+      "One close-up showing texture or color.",
+      "Respect vendors' photography preferences."
+    ]
+  },
+  {
+    "id": "where-mountains-meet-the-sky",
+    "title": "Where Mountains Meet the Sky",
+    "category": "NATURE",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Spain's mountains create breathtaking silhouettes, dramatic valleys, and endless layers of distant peaks. Find a mountain landscape and capture its scale, atmosphere, and changing perspectives.",
+      "How to complete it",
+      "Choose an accessible mountain viewpoint or marked hiking trail.",
+      "Photograph a wide panorama showing the surrounding landscape.",
+      "Find a natural foreground element to create depth.",
+      "Capture a closer view of a distinctive peak or rock formation.",
+      "REQUIREMENTS",
+      "3 photographs of a mountain landscape.",
+      "One wide panoramic composition.",
+      "One photograph with a clear foreground and background.",
+      "All photos must be taken from safe, permitted locations."
+    ]
+  },
+  {
+    "id": "the-hidden-fountain",
+    "title": "The Hidden Fountain",
+    "category": "HIDDEN GEMS",
+    "difficulty": "Easy",
+    "photos_required": "2",
+    "body": [
+      "Historic fountains can be found in quiet squares, palace gardens, and traditional courtyards throughout Spain. Discover an overlooked fountain and use its water, stonework, and surrounding architecture to create two beautiful images.",
+      "How to complete it",
+      "Search for a fountain in a public square or accessible garden.",
+      "Photograph its complete structure.",
+      "Capture a close-up of the water or decorative stonework.",
+      "REQUIREMENTS",
+      "2 photographs of the same fountain.",
+      "One full view.",
+      "One detail photograph."
+    ]
+  },
+  {
+    "id": "geometry-of-gaudi",
+    "title": "Geometry of Gaudí",
+    "category": "ARCHITECTURE",
+    "difficulty": "Hard",
+    "photos_required": "4",
+    "body": [
+      "Discover the extraordinary shapes and organic patterns inspired by Antoni Gaudí's architectural vision. Curving lines, decorative mosaics, sculptural details, and imaginative structures can turn architecture into abstract photographic art.",
+      "How to complete it",
+      "Visit a publicly accessible Modernista landmark or architectural area influenced by Gaudí.",
+      "Search for curved structures, unusual lines, and organic decorative elements.",
+      "Photograph a geometric pattern or repeating architectural detail.",
+      "Find a colorful mosaic or decorative surface.",
+      "Capture a wider image showing how the details connect with the overall building.",
+      "REQUIREMENTS",
+      "4 photographs.",
+      "One geometric composition.",
+      "One mosaic or decorative detail.",
+      "One photograph emphasizing an organic architectural form.",
+      "One wider architectural view."
+    ]
+  },
+  {
+    "id": "fishing-village-charm",
+    "title": "Fishing Village Charm",
+    "category": "COASTAL DISCOVERIES",
+    "difficulty": "Medium",
+    "photos_required": "4",
+    "body": [
+      "Discover the peaceful character of a traditional Spanish fishing village. Colorful boats, weathered harbor walls, fishing equipment, and waterfront architecture reveal the connection between local communities and the sea.",
+      "How to complete it",
+      "Visit a coastal village with a fishing harbor.",
+      "Photograph traditional fishing boats or harbor vessels.",
+      "Look for details such as ropes, nets, anchors, or colorful equipment.",
+      "Capture the waterfront architecture.",
+      "Take one wide photograph showing the harbor's atmosphere.",
+      "REQUIREMENTS",
+      "4 photographs from the same coastal village.",
+      "At least one boat.",
+      "One close-up of a maritime detail.",
+      "One wide harbor composition."
+    ]
+  },
+  {
+    "id": "the-shape-of-shadows",
+    "title": "The Shape of Shadows",
+    "category": "CREATIVE PHOTOGRAPHY",
+    "difficulty": "Hard",
+    "photos_required": "3",
+    "body": [
+      "Discover the graphic beauty of shadows cast by Spanish architecture. Balconies, arches, railings, and traditional shutters create unusual shapes that can transform simple walls and streets into striking photographic compositions.",
+      "How to complete it",
+      "Explore a sunlit historic neighborhood.",
+      "Look for strong shadows created by architectural elements.",
+      "Position your camera to emphasize interesting lines and contrasts.",
+      "Create abstract compositions using light and shadow.",
+      "Capture three different shadow patterns.",
+      "REQUIREMENTS",
+      "3 photographs emphasizing shadows.",
+      "One geometric shadow.",
+      "One shadow created by an architectural feature.",
+      "At least one photograph with strong light-dark contrast."
+    ]
+  },
+  {
+    "id": "spanish-details-up-close",
+    "title": "Spanish Details Up Close",
+    "category": "ARCHITECTURE",
+    "difficulty": "Easy",
+    "photos_required": "5",
+    "body": [
+      "The beauty of Spanish architecture often hides in its smallest details. Decorative door handles, wrought-iron patterns, ceramic ornaments, carved stone, and traditional lanterns can tell a story without revealing an entire building.",
+      "How to complete it",
+      "Explore a historic district or traditional village.",
+      "Look for decorative elements that are easy to overlook.",
+      "Move closer to reveal textures and craftsmanship.",
+      "Photograph five different architectural details.",
+      "REQUIREMENTS",
+      "5 close-up photographs.",
+      "At least three different types of architectural details.",
+      "Every image must emphasize texture, shape, or decoration."
+    ]
+  },
+  {
+    "id": "a-postcard-from-spain",
+    "title": "A Postcard from Spain",
+    "category": "CREATIVE PHOTOGRAPHY",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Create your own collection of travel postcards using real Spanish landscapes and architecture. Find three unforgettable scenes that instantly communicate the beauty and atmosphere of the places you visit.",
+      "How to complete it",
+      "Choose a picturesque Spanish town, landmark, or natural destination.",
+      "Find a viewpoint that captures the location's most recognizable features.",
+      "Create a balanced, postcard-style composition.",
+      "Capture a second scene from a different perspective.",
+      "Photograph a distinctive detail that helps tell the destination's story.",
+      "REQUIREMENTS",
+      "3 photographs from the same destination.",
+      "One wide landscape or landmark view.",
+      "One alternative perspective.",
+      "One distinctive local detail."
+    ]
+  },
+  {
+    "id": "the-orange-tree-trail",
+    "title": "The Orange Tree Trail",
+    "category": "STREET PHOTOGRAPHY",
+    "difficulty": "Easy",
+    "photos_required": "3",
+    "body": [
+      "Orange trees are a recognizable feature of many southern Spanish streets and historic squares. Discover how their vivid fruit, glossy leaves, and surrounding architecture create beautiful urban compositions.",
+      "How to complete it",
+      "Explore a neighborhood or public square with orange trees.",
+      "Find a composition combining oranges with traditional architecture.",
+      "Photograph the fruit or leaves in close-up.",
+      "Capture a wider street scene featuring the trees.",
+      "REQUIREMENTS",
+      "3 photographs featuring orange trees.",
+      "One close-up of oranges or foliage.",
+      "One image combining the trees with architecture."
+    ]
+  },
+  {
+    "id": "stone-giants",
+    "title": "Stone Giants",
+    "category": "NATURE",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Spain's natural landscapes contain extraordinary rock formations shaped by geological forces over thousands or millions of years. Find unusual cliffs, stone towers, or sculptural formations and capture the shapes that make them remarkable.",
+      "How to complete it",
+      "Visit an accessible geological site, coastal viewpoint, or mountain landscape.",
+      "Find a distinctive natural rock formation.",
+      "Photograph the entire formation to show its overall shape.",
+      "Capture its texture and geological details.",
+      "Experiment with perspective to emphasize its scale.",
+      "REQUIREMENTS",
+      "3 photographs of natural rock formations.",
+      "One wide-angle landscape view.",
+      "One close-up showing geological texture.",
+      "One composition emphasizing scale."
+    ]
+  },
+  {
+    "id": "a-window-into-spain",
+    "title": "A Window Into Spain",
+    "category": "ARCHITECTURE",
+    "difficulty": "Easy",
+    "photos_required": "4",
+    "body": [
+      "Windows reveal the personality of Spanish buildings through colorful shutters, decorative ironwork, flowers, and centuries-old architectural styles. Discover four windows that capture the visual character of different places.",
+      "How to complete it",
+      "Walk through an old town or traditional neighborhood.",
+      "Search for windows with unusual colors, shapes, or decorations.",
+      "Photograph different window styles.",
+      "Use the surrounding façade to add visual context.",
+      "REQUIREMENTS",
+      "4 photographs of different windows.",
+      "At least two contrasting architectural styles or decorative treatments.",
+      "One photograph featuring colorful shutters or flowers."
+    ]
+  },
+  {
+    "id": "the-art-of-spanish-ceramics",
+    "title": "The Art of Spanish Ceramics",
+    "category": "SPANISH CULTURE",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Traditional Spanish ceramics are celebrated for their intricate patterns, vivid colors, and regional craftsmanship. Discover beautifully decorated ceramic objects or architectural features that reflect these artistic traditions.",
+      "How to complete it",
+      "Visit a ceramic workshop open to visitors, a traditional market, or a historic building.",
+      "Find a ceramic object with a distinctive hand-painted pattern.",
+      "Photograph a close-up of the decorative details.",
+      "Capture two other examples featuring different colors or designs.",
+      "REQUIREMENTS",
+      "3 photographs of ceramic objects or decorations.",
+      "Each photograph must feature a different design.",
+      "One detailed close-up.",
+      "Photography must be permitted at the selected location."
+    ]
+  },
+  {
+    "id": "chasing-the-horizon",
+    "title": "Chasing the Horizon",
+    "category": "COASTAL DISCOVERIES",
+    "difficulty": "Easy",
+    "photos_required": "2",
+    "body": [
+      "Spain's coastlines offer beautiful uninterrupted horizons, dramatic silhouettes, and peaceful stretches of open water. Find two different ways to photograph the meeting point between sea and sky.",
+      "How to complete it",
+      "Visit a safe coastal viewpoint or accessible beach.",
+      "Find a clear view of the horizon.",
+      "Photograph one minimalist scene emphasizing sea and sky.",
+      "Create a second composition using a rock formation, boat, or coastal structure as a foreground element.",
+      "REQUIREMENTS",
+      "2 coastal photographs.",
+      "One minimalist horizon composition.",
+      "One image with a recognizable foreground element."
+    ]
+  },
+  {
+    "id": "a-story-in-three-squares",
+    "title": "A Story in Three Squares",
+    "category": "CREATIVE PHOTOGRAPHY",
+    "difficulty": "Hard",
+    "photos_required": "3",
+    "body": [
+      "Tell the story of a Spanish destination using only three square photographs. Each image should reveal a different aspect of the same place, creating a miniature visual narrative without relying on words.",
+      "How to complete it",
+      "Choose a historic town, village, or neighborhood.",
+      "Capture an establishing photograph showing the wider environment.",
+      "Find a distinctive architectural or cultural detail.",
+      "Photograph an element representing everyday local life.",
+      "Arrange the images into a visual sequence.",
+      "REQUIREMENTS",
+      "Exactly 3 square-format photographs.",
+      "One wide environmental scene.",
+      "One close-up detail.",
+      "One photograph representing local atmosphere.",
+      "All three images must come from the same destination."
+    ]
+  },
+  {
+    "id": "historic-towers",
+    "title": "Historic Towers",
+    "category": "ARCHITECTURE",
+    "difficulty": "Medium",
+    "photos_required": "3",
+    "body": [
+      "Bell towers, castle towers, minarets, and defensive watchtowers have shaped the skylines of Spanish towns for centuries. Discover three different towers and capture the architectural features that make them stand out.",
+      "How to complete it",
+      "Explore a historic town or city.",
+      "Find towers belonging to churches, castles, or defensive structures.",
+      "Photograph each tower from a position that emphasizes its height.",
+      "Look for unusual roof shapes, clocks, arches, or decorative details.",
+      "REQUIREMENTS",
+      "3 photographs of different historic towers.",
+      "One image showing a tower against the sky.",
+      "One image including nearby buildings to demonstrate scale."
+    ]
+  },
+  {
+    "id": "the-spanish-sunset-collection",
+    "title": "The Spanish Sunset Collection",
+    "category": "NATURE",
+    "difficulty": "Easy",
+    "photos_required": "4",
+    "body": [
+      "Experience the changing colors of a Spanish sunset through a sequence of photographs. From the warm glow of late afternoon to the deep colors of twilight, capture the gradual transformation of a single beautiful location.",
+      "How to complete it",
+      "Choose a safe viewpoint with a clear view of the evening sky.",
+      "Capture the landscape while sunlight is still illuminating the surroundings.",
+      "Photograph the scene as the sun approaches the horizon.",
+      "Take another image during sunset.",
+      "Capture the final photograph during twilight.",
+      "REQUIREMENTS",
+      "4 photographs from the same location.",
+      "Images must show four different stages of evening light.",
+      "A recognizable landscape or architectural element must appear in every photo.",
+      "Photographs must be presented in chronological order."
+    ]
+  }
+]

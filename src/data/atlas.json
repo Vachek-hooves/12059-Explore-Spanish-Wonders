@@ -1,0 +1,302 @@
+[
+  {
+    "id": "andalusia",
+    "name": "Andalusia",
+    "zone": "South",
+    "image": "royal-alcazar-of-seville",
+    "match": "Andalusia",
+    "tagline": "Courtyards, carved stone & olive groves",
+    "intro": "Andalusia connects historic cities with very different landscapes: Mediterranean shores, Atlantic beaches, olive-growing country and the mountains of the Sierra Nevada. Its monuments invite you to look at several periods of history together.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "In Córdoba, the Mosque–Cathedral brings architectural layers into one interior. Seville’s Royal Alcázar combines palace rooms with gardens and courtyards. Compare the arches, tiles and use of water instead of treating every historic building as the same style."
+      },
+      {
+        "title": "Gazpacho and salmorejo",
+        "text": "These cold dishes offer two ways of working with tomatoes. The region is also associated with olive oil and fried fish along the coast."
+      },
+      {
+        "title": "A closer look",
+        "text": "Look for shade as a design feature: a courtyard, narrow street or shaded garden is part of how a place is experienced."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/andalusia/",
+    "questionId": "andalusia-1"
+  },
+  {
+    "id": "catalonia",
+    "name": "Catalonia",
+    "zone": "Mediterranean",
+    "image": "park-guell",
+    "match": "Catalonia",
+    "tagline": "Mosaics, mountain monasteries & fishing towns",
+    "intro": "Catalonia stretches from the Mediterranean to the Pyrenees. Barcelona’s architecture is one introduction, but the region also includes coastal towns, medieval streets and high mountain scenery.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Gaudí’s work gives familiar materials unexpected forms. At Park Güell, broken ceramic pieces become colourful surfaces; at the Sagrada Família, branching columns evoke trees. Besalú and Montserrat offer very different architectural settings beyond Barcelona."
+      },
+      {
+        "title": "Pa amb tomàquet",
+        "text": "Bread rubbed with tomato is a useful starting point for exploring Catalan food. Compare a simple everyday dish with the more elaborate cooking you encounter in a restaurant."
+      },
+      {
+        "title": "A closer look",
+        "text": "Look closely before taking a wide photograph. A tile joint, stone carving or window shape can explain an entire building."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/catalonia/",
+    "questionId": "catalonia-1"
+  },
+  {
+    "id": "basque-country",
+    "name": "Basque Country",
+    "zone": "North",
+    "image": "san-juan-de-gaztelugatxe",
+    "match": "Basque Country",
+    "tagline": "Atlantic shores & a strong culinary identity",
+    "intro": "The Basque Country combines an Atlantic coast with green inland landscapes and cities such as Bilbao and San Sebastián. Food, contemporary culture and coastal walks make different entry points into the region.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "San Juan de Gaztelugatxe connects a rocky coastal setting with a small hermitage. Compare this exposed landscape with the urban spaces of Bilbao: regional identity is expressed through both old places and contemporary buildings."
+      },
+      {
+        "title": "Pintxos",
+        "text": "Small bites are a familiar part of Basque bar culture. Read the menu or ask how ordering works; presentation and payment arrangements vary between establishments."
+      },
+      {
+        "title": "A closer look",
+        "text": "Watch the relationship between sea and settlement: harbours, steep paths and sheltered streets tell you how people use the coast."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/basque-country/",
+    "questionId": "basque-country-1"
+  },
+  {
+    "id": "asturias",
+    "name": "Asturias",
+    "zone": "North",
+    "image": "lakes-of-covadonga",
+    "match": "Asturias",
+    "tagline": "Green valleys beneath limestone peaks",
+    "intro": "Asturias is part of northern Spain, with a coastline and a mountainous interior. The contrast between the two helps explain why one regional journey can include seaside towns, wooded valleys and high viewpoints.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "The Lakes of Covadonga provide an introduction to mountain scenery in the Picos de Europa. Notice the change in vegetation and the way paths, grazing areas and water sit within the surrounding relief."
+      },
+      {
+        "title": "Fabada",
+        "text": "This bean-based stew is strongly associated with Asturias. Regional food also includes cheeses, making the relationship between pasture and the table a useful theme to explore."
+      },
+      {
+        "title": "A closer look",
+        "text": "Compare a valley view with a mountain view. Distance and elevation can make nearby places feel very different."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/asturias/",
+    "questionId": "asturias-1"
+  },
+  {
+    "id": "navarre",
+    "name": "Navarre",
+    "zone": "North",
+    "image": "bardenas-reales",
+    "match": "Navarra",
+    "tagline": "Forests, pilgrimage paths & eroded badlands",
+    "intro": "Navarre offers striking contrasts between greener northern landscapes and the dry-looking terrain of Bardenas Reales. Pamplona provides an urban starting point for learning about the region.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "At Bardenas Reales, erosion produces ridges and isolated formations that can resemble towers. Comparing these with forest landscapes is a reminder that a regional border does not define a single type of scenery."
+      },
+      {
+        "title": "Garden produce",
+        "text": "Vegetables are an important part of Navarre’s food identity. A market is a useful place to notice what is seasonal rather than expecting the same menu everywhere."
+      },
+      {
+        "title": "A closer look",
+        "text": "Use the colour and texture of the ground as clues. Landscapes that look empty can have delicate surfaces and protected habitats."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/navarre/",
+    "questionId": "navarre-1"
+  },
+  {
+    "id": "valencia",
+    "name": "Valencian Community",
+    "zone": "Mediterranean",
+    "image": "city-of-arts-and-sciences",
+    "match": "Valencian Community",
+    "tagline": "Rice traditions & expressive modern architecture",
+    "intro": "The Valencian Community follows Spain’s eastern Mediterranean side. Coastal settlements and agricultural landscapes sit alongside cities with bold contemporary architecture.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Valencia’s City of Arts and Sciences uses large sculptural forms and water surfaces. Peñíscola offers another reading of the coast: a fortress and an old town on a rocky peninsula. Compare how each site frames the sea or the sky."
+      },
+      {
+        "title": "Paella",
+        "text": "Rice is central to the region’s culinary identity. Paella is associated with Valencia; different rice dishes have their own names, ingredients and cooking traditions."
+      },
+      {
+        "title": "A closer look",
+        "text": "Look at reflections as part of the composition when exploring modern architecture. Then compare them with the solid stone surfaces of an older fortress."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/region-of-valencia/",
+    "questionId": "valencia-1"
+  },
+  {
+    "id": "canary-islands",
+    "name": "Canary Islands",
+    "zone": "Islands",
+    "image": "timanfaya-national-park",
+    "match": "Canary Islands",
+    "tagline": "Volcanic landforms & island ingenuity",
+    "intro": "The Canary Islands are an Atlantic archipelago. Their volcanic landscapes vary between islands, so a photograph of one location cannot stand for every island experience.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Tenerife’s Teide and Lanzarote’s Timanfaya reveal different volcanic settings. Cueva de los Verdes shows an underground lava tube, while La Geria demonstrates how cultivation can adapt to a volcanic landscape."
+      },
+      {
+        "title": "Papas arrugadas and mojo",
+        "text": "Small wrinkled potatoes served with mojo sauces are a recognisable Canarian combination. Sauces and preparation vary, so ask about a dish rather than assuming every version is identical."
+      },
+      {
+        "title": "A closer look",
+        "text": "Compare three surfaces: a lava field, a cave wall and a cultivated plot. Each shows a different relationship with the same volcanic origin."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/canary-islands/",
+    "questionId": "canary-islands-1"
+  },
+  {
+    "id": "galicia",
+    "name": "Galicia",
+    "zone": "North",
+    "image": "cies-islands",
+    "match": "Galicia",
+    "tagline": "Atlantic islands, estuaries & pilgrimage heritage",
+    "intro": "Galicia occupies Spain’s north-western corner. Its coast, estuaries and islands form one introduction to the region; inland towns and the pilgrimage destination of Santiago de Compostela offer another.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "The Cíes Islands show a protected Atlantic island landscape. At Playa de las Catedrales, waves have shaped impressive rock arches. These are natural settings with changing conditions, rather than static architectural monuments."
+      },
+      {
+        "title": "Pulpo and seafood",
+        "text": "Octopus and other seafood are closely associated with Galician cooking. Local markets and menus make the connection between fishing communities and food especially visible."
+      },
+      {
+        "title": "A closer look",
+        "text": "Watch how the sea changes a scene. A shoreline seen at one tide can look entirely different later in the day."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/galicia/",
+    "questionId": "galicia-1"
+  },
+  {
+    "id": "aragon",
+    "name": "Aragón",
+    "zone": "Interior",
+    "image": "albarracin",
+    "match": "Aragón",
+    "tagline": "Mountain horizons & intricate brickwork",
+    "intro": "Aragón brings together the Pyrenees, the Ebro valley and historic towns. Zaragoza, Huesca and Teruel introduce different parts of this inland region.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Mudéjar architecture is a major cultural theme in Aragón. In Albarracín, streets, walls and buildings follow a dramatic landscape. Look at the relationship between building materials and the colours of the surrounding terrain."
+      },
+      {
+        "title": "Ternasco and Teruel ham",
+        "text": "Aragón’s food traditions include lamb and cured ham. The region’s agricultural products offer another way to connect a meal with the landscape around it."
+      },
+      {
+        "title": "A closer look",
+        "text": "When exploring an old town, compare its skyline with the route at street level. Walls and towers can organise the view from far away."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/aragon/",
+    "questionId": "aragon-1"
+  },
+  {
+    "id": "castile-leon",
+    "name": "Castile and León",
+    "zone": "Interior",
+    "image": "aqueduct-of-segovia",
+    "match": "Castile and León",
+    "tagline": "Roman engineering & landscapes reshaped by people",
+    "intro": "Castile and León occupies a large part of inland Spain. Its historic cities and rural landscapes offer opportunities to compare different periods of settlement and engineering.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Segovia’s aqueduct is an example of Roman water infrastructure. Las Médulas preserves a landscape transformed by Roman gold mining. Together they show that engineering can produce both a monument and a changed landscape."
+      },
+      {
+        "title": "Roasts and regional produce",
+        "text": "Roast dishes are one part of the region’s culinary traditions. Explore local menus as you move between cities rather than treating such a large region as one uniform food destination."
+      },
+      {
+        "title": "A closer look",
+        "text": "Ask what a monument originally did. A beautiful structure may first have been a practical answer to water, transport or defence."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/castilla-leon/",
+    "questionId": "castile-leon-1"
+  },
+  {
+    "id": "balearic-islands",
+    "name": "Balearic Islands",
+    "zone": "Islands",
+    "image": "dalt-vila",
+    "match": "Balearic Islands",
+    "tagline": "Mediterranean coves & fortified island towns",
+    "intro": "The Balearic Islands lie in the Mediterranean. Their island landscapes include coves, rural areas and historic settlements; each island has its own character.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Dalt Vila rises above Ibiza’s harbour. Its defensive walls and elevated streets reveal a history beyond the island’s beaches. Compare the fortress gateways with the open views from the bastions."
+      },
+      {
+        "title": "Ensaimada",
+        "text": "This pastry is associated with Mallorca. Regional specialities are a reminder to distinguish between islands rather than attributing every dish to the whole archipelago."
+      },
+      {
+        "title": "A closer look",
+        "text": "Use a harbour viewpoint to understand a fortified town. The relation between walls, entrances and sea approaches becomes easier to see."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/balearic-islands/",
+    "questionId": "balearic-islands-1"
+  },
+  {
+    "id": "castile-la-mancha",
+    "name": "Castile-La Mancha",
+    "zone": "Interior",
+    "image": "historic-city-of-toledo",
+    "match": "Castile-La Mancha",
+    "tagline": "Historic quarters & the landscapes of literature",
+    "intro": "Castile-La Mancha connects historic cities with inland landscapes that are associated with the literary world of Don Quixote. Toledo provides one particularly rich introduction to its built heritage.",
+    "sections": [
+      {
+        "title": "Read the landscape",
+        "text": "Toledo preserves Christian, Muslim and Jewish architectural traditions. Streets, religious buildings and river viewpoints tell different parts of that history. Explore individual places carefully rather than treating the city’s past as a single simple story."
+      },
+      {
+        "title": "Manchego and marzipan",
+        "text": "Manchego cheese is associated with La Mancha, while Toledo is known for marzipan. These are different culinary traditions within the same autonomous community."
+      },
+      {
+        "title": "A closer look",
+        "text": "Follow a viewpoint with a close-up visit. A city silhouette helps you orient yourself; a doorway or interior reveals details the skyline cannot."
+      }
+    ],
+    "source": "https://www.spain.info/en/region/castilla-la-mancha/",
+    "questionId": "castile-la-mancha-1"
+  }
+]

@@ -1,45 +1,40 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
-
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
-
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
+import React, { useState } from 'react';
+import { StatusBar } from 'react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { TravelProvider, useTravel } from './src/store/TravelStore';
+import { Splash, Onboarding } from './src/screens/WelcomeScreens';
+import { AppNavigator } from './src/navigation/AppNavigator';
+function Root() {
+  const [loaded, setLoaded] = useState(false);
+  const { state, ready } = useTravel();
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
-  );
-}
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
+    <>
+      <StatusBar
+        barStyle={
+          !loaded || !state.onboarded ? 'light-content' : 'dark-content'
+        }
+        backgroundColor="transparent"
+        translucent
       />
-    </View>
+      {!loaded || !ready ? (
+        <Splash onDone={() => setLoaded(true)} />
+      ) : !state.onboarded ? (
+        <Onboarding />
+      ) : (
+        <AppNavigator />
+      )}
+    </>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
-
-export default App;
+export default function App() {
+  return (
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <SafeAreaProvider>
+        <TravelProvider>
+          <Root />
+        </TravelProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
+  );
+}

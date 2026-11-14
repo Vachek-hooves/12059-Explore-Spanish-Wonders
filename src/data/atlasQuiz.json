@@ -1,0 +1,226 @@
+[
+  {
+    "id": "andalusia-1",
+    "regionId": "andalusia",
+    "question": "Which city is home to the Royal Alcázar?",
+    "options": ["Seville", "Bilbao", "Segovia"],
+    "correct": 0,
+    "explanation": "The Royal Alcázar of Seville is one of the palace complexes featured in this app."
+  },
+  {
+    "id": "andalusia-2",
+    "regionId": "andalusia",
+    "question": "Which food topic is featured in our Andalusia guide?",
+    "options": ["Pa amb tomàquet", "Fabada", "Gazpacho and salmorejo"],
+    "correct": 2,
+    "explanation": "These cold dishes offer two ways of working with tomatoes. The region is also associated with olive oil and fried fish along the coast."
+  },
+  {
+    "id": "catalonia-1",
+    "regionId": "catalonia",
+    "question": "What is trencadís?",
+    "options": [
+      "A mountain trail",
+      "A type of fishing boat",
+      "Mosaic made from broken ceramic pieces"
+    ],
+    "correct": 2,
+    "explanation": "Park Güell uses trencadís to turn ceramic fragments into decorative surfaces."
+  },
+  {
+    "id": "catalonia-2",
+    "regionId": "catalonia",
+    "question": "Which food topic is featured in our Catalonia guide?",
+    "options": ["Garden produce", "Pa amb tomàquet", "Pintxos"],
+    "correct": 1,
+    "explanation": "Bread rubbed with tomato is a useful starting point for exploring Catalan food. Compare a simple everyday dish with the more elaborate cooking you encounter in a restaurant."
+  },
+  {
+    "id": "basque-country-1",
+    "regionId": "basque-country",
+    "question": "Which sea-facing region includes Gaztelugatxe?",
+    "options": ["Balearic Islands", "Basque Country", "Castile-La Mancha"],
+    "correct": 1,
+    "explanation": "Gaztelugatxe is near Bermeo in Biscay, in the Basque Country."
+  },
+  {
+    "id": "basque-country-2",
+    "regionId": "basque-country",
+    "question": "Which food topic is featured in our Basque Country guide?",
+    "options": ["Pintxos", "Fabada", "Paella"],
+    "correct": 0,
+    "explanation": "Small bites are a familiar part of Basque bar culture. Read the menu or ask how ordering works; presentation and payment arrangements vary between establishments."
+  },
+  {
+    "id": "asturias-1",
+    "regionId": "asturias",
+    "question": "Which landscape is associated with Covadonga’s lakes?",
+    "options": [
+      "The Picos de Europa",
+      "The central La Mancha plain",
+      "Lanzarote’s lava fields"
+    ],
+    "correct": 0,
+    "explanation": "The lakes are a mountain destination in Asturias within the Picos de Europa."
+  },
+  {
+    "id": "asturias-2",
+    "regionId": "asturias",
+    "question": "Which food topic is featured in our Asturias guide?",
+    "options": ["Garden produce", "Papas arrugadas and mojo", "Fabada"],
+    "correct": 2,
+    "explanation": "This bean-based stew is strongly associated with Asturias. Regional food also includes cheeses, making the relationship between pasture and the table a useful theme to explore."
+  },
+  {
+    "id": "navarre-1",
+    "regionId": "navarre",
+    "question": "What is Bardenas Reales known for?",
+    "options": [
+      "A coral reef",
+      "An alpine glacier",
+      "Eroded badland formations"
+    ],
+    "correct": 2,
+    "explanation": "Bardenas Reales is known for dry-looking, eroded landscapes and distinctive formations."
+  },
+  {
+    "id": "navarre-2",
+    "regionId": "navarre",
+    "question": "Which food topic is featured in our Navarre guide?",
+    "options": ["Pulpo and seafood", "Garden produce", "Paella"],
+    "correct": 1,
+    "explanation": "Vegetables are an important part of Navarre’s food identity. A market is a useful place to notice what is seasonal rather than expecting the same menu everywhere."
+  },
+  {
+    "id": "valencia-1",
+    "regionId": "valencia",
+    "question": "Which region is especially associated with paella?",
+    "options": ["Asturias", "Valencian Community", "Galicia"],
+    "correct": 1,
+    "explanation": "Valencia has a strong rice-growing and rice-cooking tradition."
+  },
+  {
+    "id": "valencia-2",
+    "regionId": "valencia",
+    "question": "Which food topic is featured in our Valencian Community guide?",
+    "options": [
+      "Paella",
+      "Papas arrugadas and mojo",
+      "Ternasco and Teruel ham"
+    ],
+    "correct": 0,
+    "explanation": "Rice is central to the region’s culinary identity. Paella is associated with Valencia; different rice dishes have their own names, ingredients and cooking traditions."
+  },
+  {
+    "id": "canary-islands-1",
+    "regionId": "canary-islands",
+    "question": "How was Cueva de los Verdes formed?",
+    "options": [
+      "By volcanic lava flows",
+      "By Roman excavation",
+      "By a modern quarry"
+    ],
+    "correct": 0,
+    "explanation": "The cave is part of a volcanic lava-tube system on Lanzarote."
+  },
+  {
+    "id": "canary-islands-2",
+    "regionId": "canary-islands",
+    "question": "Which food topic is featured in our Canary Islands guide?",
+    "options": [
+      "Pulpo and seafood",
+      "Roasts and regional produce",
+      "Papas arrugadas and mojo"
+    ],
+    "correct": 2,
+    "explanation": "Small wrinkled potatoes served with mojo sauces are a recognisable Canarian combination. Sauces and preparation vary, so ask about a dish rather than assuming every version is identical."
+  },
+  {
+    "id": "galicia-1",
+    "regionId": "galicia",
+    "question": "Which ocean shapes Galicia’s coastline?",
+    "options": ["The Indian Ocean", "The Pacific", "The Atlantic"],
+    "correct": 2,
+    "explanation": "Galicia faces the Atlantic, including the island setting of Cíes."
+  },
+  {
+    "id": "galicia-2",
+    "regionId": "galicia",
+    "question": "Which food topic is featured in our Galicia guide?",
+    "options": ["Ensaimada", "Pulpo and seafood", "Ternasco and Teruel ham"],
+    "correct": 1,
+    "explanation": "Octopus and other seafood are closely associated with Galician cooking. Local markets and menus make the connection between fishing communities and food especially visible."
+  },
+  {
+    "id": "aragon-1",
+    "regionId": "aragon",
+    "question": "Which region contains Albarracín?",
+    "options": ["Canary Islands", "Aragón", "Catalonia"],
+    "correct": 1,
+    "explanation": "Albarracín is in Teruel, one of Aragón’s provinces."
+  },
+  {
+    "id": "aragon-2",
+    "regionId": "aragon",
+    "question": "Which food topic is featured in our Aragón guide?",
+    "options": [
+      "Ternasco and Teruel ham",
+      "Roasts and regional produce",
+      "Manchego and marzipan"
+    ],
+    "correct": 0,
+    "explanation": "Aragón’s food traditions include lamb and cured ham. The region’s agricultural products offer another way to connect a meal with the landscape around it."
+  },
+  {
+    "id": "castile-leon-1",
+    "regionId": "castile-leon",
+    "question": "What was Segovia’s aqueduct built to transport?",
+    "options": ["Water", "Grain", "Gold ore"],
+    "correct": 0,
+    "explanation": "The Roman aqueduct formed part of a water supply system."
+  },
+  {
+    "id": "castile-leon-2",
+    "regionId": "castile-leon",
+    "question": "Which food topic is featured in our Castile and León guide?",
+    "options": [
+      "Ensaimada",
+      "Gazpacho and salmorejo",
+      "Roasts and regional produce"
+    ],
+    "correct": 2,
+    "explanation": "Roast dishes are one part of the region’s culinary traditions. Explore local menus as you move between cities rather than treating such a large region as one uniform food destination."
+  },
+  {
+    "id": "balearic-islands-1",
+    "regionId": "balearic-islands",
+    "question": "Which sea surrounds the Balearic Islands?",
+    "options": ["The Baltic", "The North Sea", "The Mediterranean"],
+    "correct": 2,
+    "explanation": "The Balearics are a Mediterranean archipelago, unlike the Atlantic Canaries."
+  },
+  {
+    "id": "balearic-islands-2",
+    "regionId": "balearic-islands",
+    "question": "Which food topic is featured in our Balearic Islands guide?",
+    "options": ["Pa amb tomàquet", "Ensaimada", "Manchego and marzipan"],
+    "correct": 1,
+    "explanation": "This pastry is associated with Mallorca. Regional specialities are a reminder to distinguish between islands rather than attributing every dish to the whole archipelago."
+  },
+  {
+    "id": "castile-la-mancha-1",
+    "regionId": "castile-la-mancha",
+    "question": "Which river curves around historic Toledo?",
+    "options": ["The Thames", "The Tagus", "The Seine"],
+    "correct": 1,
+    "explanation": "Toledo stands above a dramatic bend in the Tagus River."
+  },
+  {
+    "id": "castile-la-mancha-2",
+    "regionId": "castile-la-mancha",
+    "question": "Which food topic is featured in our Castile-La Mancha guide?",
+    "options": ["Manchego and marzipan", "Gazpacho and salmorejo", "Pintxos"],
+    "correct": 0,
+    "explanation": "Manchego cheese is associated with La Mancha, while Toledo is known for marzipan. These are different culinary traditions within the same autonomous community."
+  }
+]
