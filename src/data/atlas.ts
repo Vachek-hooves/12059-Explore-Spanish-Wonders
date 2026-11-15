@@ -1,6 +1,6 @@
-import regionData from './atlas.json';
+import regionData from './regions.json';
 import quizData from './atlasQuiz.json';
-import { Place } from './index';
+import type { Place } from './index';
 export const regions = regionData;
 export const atlasQuiz = quizData;
 export const regionForPlace = (place: Place) =>
