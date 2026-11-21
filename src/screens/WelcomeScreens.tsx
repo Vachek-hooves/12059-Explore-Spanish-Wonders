@@ -78,7 +78,7 @@ const slides = [
   {
     image: 'onboarding-1',
     title: 'Every Journey Starts Somewhere',
-    text: 'Explore regional culture, learn useful Spanish phrases, and test your knowledge in Spain Atlas. Save your favourites and learn at your own pace.',
+    text: 'Discover surprising facts about Spain’s landmarks, landscapes, and hidden gems. Explore the stories behind each place and learn at your own pace.',
   },
   {
     image: 'onboarding-2',

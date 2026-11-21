@@ -1,4 +1,4 @@
-package com.explorespanishwonders
+package com.explorespanish.wonders
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,4 @@
-package com.explorespanishwonders
+package com.explorespanish.wonders
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

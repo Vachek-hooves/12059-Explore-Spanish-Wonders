@@ -118,7 +118,7 @@ export function PlaceScreen({
           if (region) {
             navigation.navigate('Region', { id: region.id });
           } else {
-            navigation.navigate('Main', { screen: 'Atlas' });
+            navigation.navigate('Main', { screen: 'Facts' });
           }
         }}
       />

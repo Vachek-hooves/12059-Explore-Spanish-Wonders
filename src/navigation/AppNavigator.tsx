@@ -13,7 +13,8 @@ import { Icon } from '../components/UI';
 import { colors as c } from '../theme/theme';
 import { DiscoverScreen } from '../screens/DiscoverScreen';
 import { PlaceScreen } from '../screens/PlaceScreen';
-import { AtlasScreen, RegionScreen } from '../screens/AtlasScreen';
+import { RegionScreen } from '../screens/AtlasScreen';
+import { FactsScreen } from '../screens/FactsScreen';
 import { useAdaptiveLayout } from '../hooks/useAdaptiveLayout';
 import { PlannerScreen, CalculatorScreen } from '../screens/PlannerScreen';
 import { JournalScreen, ArticleScreen } from '../screens/JournalScreen';
@@ -126,7 +127,7 @@ function Tabs() {
       tabBar={props => <TabBar {...props} />}
     >
       <Tab.Screen name="Discover" component={DiscoverScreen} />
-      <Tab.Screen name="Atlas" component={AtlasScreen} />
+      <Tab.Screen name="Facts" component={FactsScreen} />
       <Tab.Screen name="Planner" component={PlannerScreen} />
       <Tab.Screen name="Journal" component={JournalScreen} />
       <Tab.Screen name="Challenges" component={ChallengesScreen} />

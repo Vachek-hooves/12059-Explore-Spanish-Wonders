@@ -480,10 +480,10 @@ export function RegionScreen({
   if (!region) {
     return (
       <Screen>
-        <Button title="Back to Atlas" onPress={() => navigation.goBack()} />
+        <Button title="Back" onPress={() => navigation.goBack()} />
         <Empty
           title="Region not found"
-          text="Choose a guide from Spain Atlas."
+          text="Choose a destination to explore its regional culture."
         />
       </Screen>
     );
@@ -498,7 +498,7 @@ export function RegionScreen({
           label="Go back"
           onPress={() => navigation.goBack()}
         />
-        <Label color={c.teal}>SPAIN ATLAS</Label>
+        <Label color={c.teal}>REGIONAL CULTURE</Label>
       </View>
       <View style={styles.regionCard}>
         <ImageBackground
@@ -558,7 +558,7 @@ export function RegionScreen({
         <Heading small>Official regional guide</Heading>
         <Body>
           Read more on Spain’s official tourism website. The regional overview
-          is available online; this Atlas guide stays available offline.
+          is available online; this regional guide stays available offline.
         </Body>
         <Button
           title={`Read about ${region.name} ↗`}

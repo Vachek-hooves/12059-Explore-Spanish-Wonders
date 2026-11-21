@@ -1,7 +1,7 @@
 import type { NavigatorScreenParams } from '@react-navigation/native';
 export type TabsParams = {
   Discover: undefined;
-  Atlas: undefined;
+  Facts: undefined;
   Planner: undefined;
   Journal: undefined;
   Challenges: undefined;

@@ -17,7 +17,7 @@ npm run ios
 
 - Four-second local WebView route animation and three onboarding pages.
 - 28 destinations with local images, search, category filters, bookmarks, sharing and directions.
-- Spain Atlas: 12 regional guides with official English reading links, 20 phrase cards and a 24-question quiz with saved progress.
+- Interesting Facts: offline destination facts with photos, search and regional filters, plus links to destination details.
 - Trip budget, fuel, travel-time and group-split calculators with persisted inputs.
 - 24 full English travel articles supplied with the project.
 - 28 photo challenges with camera/library import, requirement confirmation, local galleries and deletion.
