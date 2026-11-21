@@ -114,7 +114,7 @@ export function Fade({
 export function Screen({
   children,
   background = c.cream,
-  tint,
+  tint = c.tint,
 }: {
   children: React.ReactNode;
   background?: string;
@@ -191,7 +191,7 @@ export function Body({
       style={{
         fontSize: 15,
         lineHeight: 24,
-        color: light ? '#D8E3EE' : c.muted,
+        color: light ? c.lightText : c.muted,
         marginBottom: 12,
       }}
     >
@@ -245,7 +245,7 @@ export function Button({
       })}
     >
       <LinearGradient
-        colors={secondary ? ['#FFFFFF', '#F3F3F1'] : [c.navy, '#173E66']}
+        colors={secondary ? ['#FFFFFF', '#EAF4EC'] : [c.navy, c.primaryEnd]}
         style={s.button}
       >
         {icon && <Icon name={icon} color={secondary ? c.navy : c.white} />}
@@ -412,7 +412,7 @@ export function Empty({ title, text }: { title: string; text: string }) {
       <View
         style={{
           padding: 23,
-          backgroundColor: '#FFF0C6',
+          backgroundColor: c.soft,
           borderRadius: 50,
           marginBottom: 20,
         }}
@@ -440,7 +440,7 @@ export const s = StyleSheet.create({
     padding: 22,
     marginBottom: 14,
     borderWidth: 1,
-    borderColor: '#F4EFE7',
+    borderColor: c.line,
   },
   button: {
     padding: 18,

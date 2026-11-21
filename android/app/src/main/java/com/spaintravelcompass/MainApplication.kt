@@ -1,4 +1,4 @@
-package com.explorespanish.wonders
+package com.spaintravelcompass
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -75,7 +75,7 @@ export function PlaceCard({
       >
         <ImageBackground source={images[place.image]} style={{ height: 390 }}>
           <LinearGradient
-            colors={['transparent', '#102F53EE']}
+            colors={['transparent', '#143E2BEE']}
             style={{ flex: 1, padding: 20, justifyContent: 'space-between' }}
           >
             <View style={s.between}>
@@ -96,13 +96,13 @@ export function PlaceCard({
               {controls}
             </View>
             <View>
-              <Text style={{ color: '#DFE9EE', fontSize: 12, marginBottom: 8 }}>
+              <Text style={{ color: '#E0EFE3', fontSize: 12, marginBottom: 8 }}>
                 ⌖ {place.location}
               </Text>
               <Heading light>{place.title}</Heading>
               <Text
                 numberOfLines={2}
-                style={{ color: '#D9E4EF', lineHeight: 20 }}
+                style={{ color: '#E0EFE3', lineHeight: 20 }}
               >
                 {place.body[0]}
               </Text>
@@ -169,7 +169,7 @@ export function DiscoverScreen() {
   );
   const editorial = tab === 'Discover' && !query && category === 'All';
   return (
-    <Screen tint="#FFE1A2">
+    <Screen tint={c.tint}>
       <View style={s.between}>
         <View style={{ flex: 1 }}>
           <Label>HOLA, TRAVELER</Label>
@@ -237,7 +237,7 @@ export function DiscoverScreen() {
                         style={{ height: 255 }}
                       >
                         <LinearGradient
-                          colors={['transparent', '#102F53EE']}
+                          colors={['transparent', '#143E2BEE']}
                           style={{
                             flex: 1,
                             padding: 16,
@@ -257,7 +257,7 @@ export function DiscoverScreen() {
                           </Text>
                           <Text
                             style={{
-                              color: '#DAE5EE',
+                              color: '#E0EFE3',
                               fontSize: 11,
                               marginTop: 4,
                             }}

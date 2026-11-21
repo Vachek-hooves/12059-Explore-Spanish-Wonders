@@ -1,4 +1,4 @@
-package com.explorespanish.wonders
+package com.spaintravelcompass
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

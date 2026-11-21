@@ -60,7 +60,7 @@ export function AtlasScreen() {
         .includes(query.toLowerCase()),
   );
   return (
-    <Screen tint="#D7EDE5">
+    <Screen tint={c.tint}>
       <Label>THE CULTURE COLLECTION</Label>
       <Heading>Get to know{'\n'}the real Spain.</Heading>
       <Body>
@@ -138,7 +138,7 @@ export function AtlasScreen() {
                         style={styles.cover}
                       >
                         <Gradient
-                          colors={['#102F5300', '#102F53F5']}
+                          colors={['#143E2B00', '#143E2BF5']}
                           style={styles.coverContent}
                         >
                           <Label color={c.gold}>
@@ -506,7 +506,7 @@ export function RegionScreen({
           style={styles.detailCover}
         >
           <Gradient
-            colors={['#102F5300', '#102F53EF']}
+            colors={['#143E2B00', '#143E2BEF']}
             style={styles.coverContent}
           >
             <Label color={c.gold}>{region.zone.toUpperCase()}</Label>

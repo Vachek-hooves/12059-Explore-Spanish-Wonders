@@ -12,6 +12,7 @@ import { WebView } from 'react-native-webview';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { images } from '../theme/images';
 import { colors as c, serif } from '../theme/theme';
+import Gradient from '../components/Gradient';
 import { Body, Button } from '../components/UI';
 import { useTravel } from '../store/TravelStore';
 const html = `<!DOCTYPE html><html><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;background:transparent;overflow:hidden}svg{width:100%;height:65px}path{stroke:#ffbd00;stroke-width:3;fill:none;stroke-dasharray:500;stroke-dashoffset:500;animation:route 4s linear forwards}circle{fill:white;offset-path:path('M10 48 C80 0 140 70 210 30 S290 0 320 32');animation:move 4s linear forwards}@keyframes route{to{stroke-dashoffset:0}}@keyframes move{to{offset-distance:100%}}.row{display:flex;justify-content:space-between;font:11px sans-serif;letter-spacing:2px;color:white}</style><svg viewBox="0 0 330 65"><path d="M10 48 C80 0 140 70 210 30 S290 0 320 32"/><circle r="4"/></svg><div class="row"><span>PLOTTING YOUR ROUTE</span><span id="p">0%</span></div><script>let start=Date.now();let t=setInterval(()=>{let p=Math.min(100,Math.round((Date.now()-start)/40));document.getElementById('p').textContent=p+'%';if(p===100){clearInterval(t);window.ReactNativeWebView.postMessage('done')}},40)</script></html>`;
@@ -29,13 +30,13 @@ export function Splash({ onDone }: { onDone: () => void }) {
     return () => clearTimeout(t);
   });
   return (
-    <ImageBackground
-      source={images.loader}
+    <Gradient
+      colors={[c.navy, c.primaryEnd, c.teal]}
       style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}
     >
       <Text style={styles.logo}>
-        Explore{'\n'}Spanish{'\n'}
-        <Text style={{ color: c.gold }}>Wonders</Text>
+        Spain{'\n'}Travel{'\n'}
+        <Text style={{ color: c.gold }}>Compass</Text>
       </Text>
       <Text
         style={{
@@ -66,13 +67,13 @@ export function Splash({ onDone }: { onDone: () => void }) {
           opaque={false}
         />
       </View>
-    </ImageBackground>
+    </Gradient>
   );
 }
 const slides = [
   {
     image: 'onboarding',
-    title: 'Explore Spain Beyond\nthe Ordinary',
+    title: 'Spain Travel Compass',
     text: 'Discover breathtaking landmarks, charming towns, hidden coastal escapes, and unforgettable destinations across Spain.',
   },
   {
@@ -187,7 +188,7 @@ export function Onboarding() {
                   width: index === i ? 28 : 8,
                   height: 8,
                   borderRadius: 4,
-                  backgroundColor: index === i ? c.coral : '#CFCEC9',
+                  backgroundColor: index === i ? c.coral : '#B3CCBA',
                 }}
               />
             ))}

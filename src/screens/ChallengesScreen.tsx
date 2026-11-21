@@ -47,11 +47,11 @@ export function ChallengesScreen() {
       x => state.photos[x.id]?.photos.length && !state.photos[x.id]?.completed,
     ) || challenges[0];
   return (
-    <Screen tint="#FBD1C2">
+    <Screen tint={c.tint}>
       <Label>PHOTO CHALLENGES</Label>
       <Heading>Chase the{'\n'}perfect shot</Heading>
       <LinearGradient
-        colors={['#FFBB00', '#C75843']}
+        colors={[c.teal, c.navy]}
         style={{ padding: 25, borderRadius: 32, marginVertical: 12 }}
       >
         <Label color="white">YOUR NEXT ADVENTURE</Label>
@@ -226,14 +226,14 @@ export function ChallengeScreen({
             onPress={() =>
               shareText(
                 challenge.title,
-                `I completed ${challenge.title} with ${progress.photos.length} photos in Explore Spanish Wonders.`,
+                `I completed ${challenge.title} with ${progress.photos.length} photos in Spain Travel Compass.`,
               )
             }
           />
         )}
       </View>
       <LinearGradient
-        colors={['#0877DA', '#102F53']}
+        colors={[c.blue, c.navy]}
         style={{ padding: 24, borderRadius: 28, marginVertical: 22 }}
       >
         <Label color={c.gold}>{challenge.category}</Label>
@@ -406,7 +406,7 @@ export function ChallengeScreen({
         <View
           style={{
             flex: 1,
-            backgroundColor: '#071B30F5',
+            backgroundColor: '#0B2419F5',
             paddingTop: 60,
             paddingBottom: 40,
           }}

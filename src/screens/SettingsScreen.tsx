@@ -30,7 +30,7 @@ export function SettingsScreen({
           source={images['icon-r32']}
           style={{ width: 80, height: 80, borderRadius: 20, marginBottom: 20 }}
         />
-        <Heading>Your travel companion</Heading>
+        <Heading>Spain Travel Compass</Heading>
       </View>
       <Card>
         <Heading small>Made for your journey</Heading>

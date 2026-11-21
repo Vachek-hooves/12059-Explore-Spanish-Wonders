@@ -57,7 +57,7 @@ export function JournalScreen() {
             <Heading light>{articles[0].title}</Heading>
             <Text
               numberOfLines={3}
-              style={{ color: '#C4D4E4', lineHeight: 21, marginBottom: 18 }}
+              style={{ color: '#E0EFE3', lineHeight: 21, marginBottom: 18 }}
             >
               {articles[0].body[0]}
             </Text>
@@ -80,7 +80,7 @@ export function JournalScreen() {
                   top: -8,
                   fontFamily: serif,
                   fontSize: 80,
-                  color: '#F5EEE7',
+                  color: '#E0EFE3',
                 }}
               >
                 {String(i + 1).padStart(2, '0')}
@@ -181,8 +181,8 @@ export function ArticleScreen({
           ),
         )}
       {keyIndex >= 0 && (
-        <Card style={{ backgroundColor: '#C8623A', marginTop: 22 }}>
-          <Label color="#FFF0DC">✓ KEY TAKEAWAYS</Label>
+        <Card style={{ backgroundColor: c.teal, marginTop: 22 }}>
+          <Label color="#E0EFE3">✓ KEY TAKEAWAYS</Label>
           {article.body.slice(keyIndex + 1).map(t => (
             <Body key={t} light>
               • {t}

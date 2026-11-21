@@ -55,7 +55,7 @@ function TabBar({ state, navigation }: BottomTabBarProps) {
           backgroundColor: '#FFFFFFF5',
           width: '100%',
           maxWidth: 570,
-          shadowColor: '#153148',
+          shadowColor: '#143E2B',
           shadowOpacity: 0.22,
           shadowRadius: 16,
           shadowOffset: { width: 0, height: 9 },
@@ -84,7 +84,7 @@ function TabBar({ state, navigation }: BottomTabBarProps) {
             >
               <LinearGradient
                 colors={
-                  focused ? ['#FF493D', '#FF8040'] : ['#FFFFFF00', '#FFFFFF00']
+                  focused ? [c.coral, c.accentEnd] : ['#FFFFFF00', '#FFFFFF00']
                 }
                 style={{
                   minHeight: rail ? 60 : 49,

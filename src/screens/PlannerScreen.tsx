@@ -39,34 +39,34 @@ const tools = [
     title: 'Trip Budget',
     text: 'Total cost, per-person share and category split',
     icon: 'wallet',
-    colors: ['#0877DA', '#102F53'],
+    colors: [c.blue, c.navy],
   },
   {
     kind: 'fuel',
     title: 'Fuel Cost',
     text: 'Litres and euros for your road trip',
     icon: 'fuel',
-    colors: ['#FA453A', '#AA1644'],
+    colors: [c.coral, c.navy],
   },
   {
     kind: 'time',
     title: 'Travel Time',
     text: 'Driving, stops and total journey time',
     icon: 'clock',
-    colors: ['#FFBC00', '#C56849'],
+    colors: ['#62743A', c.navy],
   },
   {
     kind: 'split',
     title: 'Group Split',
     text: 'Fair shares of shared costs among friends',
     icon: 'people',
-    colors: ['#269F92', '#105563'],
+    colors: [c.teal, c.navy],
   },
 ] as const;
 export function PlannerScreen() {
   const nav = useNavigation<NativeStackNavigationProp<RootParams>>();
   return (
-    <Screen tint="#D4E3EB">
+    <Screen tint={c.tint}>
       <Label>TRAVEL PLANNER</Label>
       <Heading>Calculate{'\n'}your trip</Heading>
       <Body>
@@ -346,7 +346,7 @@ export function CalculatorScreen({
             colors={[...tool.colors]}
             style={{ padding: 26, borderRadius: 28, marginBottom: 16 }}
           >
-            <Label color="#DCE8F0">
+            <Label color="#E0EFE3">
               {kind === 'time'
                 ? 'TOTAL JOURNEY TIME'
                 : 'TOTAL ESTIMATED AMOUNT'}
