@@ -1,45 +1,24 @@
-# Explore Spanish Wonders
+# Explore Spanish Wonders (Android)
 
-A React Native / TypeScript travel companion built around the supplied designs and local image assets.
+A native Android travel guide built with Kotlin and Jetpack Compose. The app includes 28 destinations, 24 journal articles, 12 regional guides, 20 Spanish phrases, a 24-question quiz, four travel calculators, and 28 photo challenges. Guide content is bundled for offline use.
 
-## Run
+## Build
 
-Requires Node 22.11 or newer, Xcode for iOS, and Android SDK / Java 17 for Android.
-
-```sh
-npm install
-cd ios && pod install && cd ..
-npm start
-npm run ios
-```
-
-## Features
-
-- Four-second local WebView route animation and three onboarding pages.
-- 28 destinations with local images, search, category filters, bookmarks, sharing and directions.
-- Interesting Facts: offline destination facts with photos, search and regional filters, plus links to destination details.
-- Trip budget, fuel, travel-time and group-split calculators with persisted inputs.
-- 24 full English travel articles supplied with the project.
-- 28 photo challenges with camera/library import, requirement confirmation, local galleries and deletion.
-- AsyncStorage persists personal data; imported photos are copied into app document storage.
-- Responsive layouts react to window resizing, landscape, small phones and expanded foldable displays. Content uses safe areas and scrollable forms.
-
-User collections and calculator amounts start empty. No sample photos, completed challenges or personal markers are inserted. All bundled imagery comes from the original project assets.
-
-## Structure
-
-`src/components` contains shared UI, `src/screens` contains feature screens, `src/navigation` defines typed React Navigation routes, `src/store` handles persistence, `src/data` contains editorial content, and `src/utils` contains calculations and device integrations.
-
-## Validation
+Open `android/` in Android Studio with JDK 17 and Android SDK 36, or run:
 
 ```sh
-npx tsc --noEmit
-npm test -- --runInBand
-npm run lint
+cd android
+./gradlew :app:assembleDebug
 ```
 
-Calculator tests cover overnight costs, decimal input, return journeys, stop durations, selected participants and invalid input. Additional checks verify content identifiers and coordinates.
+The APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
-External reading links and directions need connectivity. Camera capture needs a physical device with a camera. User data is local to the installation; uninstalling the app removes it.
+Release signing is supplied through the `MYAPP_UPLOAD_STORE_FILE`, `MYAPP_UPLOAD_STORE_PASSWORD`, `MYAPP_UPLOAD_KEY_ALIAS`, and `MYAPP_UPLOAD_KEY_PASSWORD` Gradle properties. Keep the prior production signing key when distributing an update.
 
-Navigation switches to a vertical rail when window width exceeds height. Layout responds to window resizing without assuming unreleased device dimensions.
+## Local data migration
+
+The application ID remains `com.explorespanish.wonders`. On first native launch, the app imports the `spanish-wonders-v1` JSON record from the React Native AsyncStorage `RKStorage` database into Android DataStore. Saved destinations, atlas progress, calculator drafts, challenge entries, and archived markers are retained. Challenge photos remain in the app's `files/challenge-photos` directory. Keep the previous app's data during an upgrade; uninstalling it first removes that data.
+
+## Migration branch
+
+The React Native implementation is preserved on the committed `android` branch. This branch contains the standalone Android app. Device smoke tests, upgrade and data-retention checks, and release signing verification are still required before distribution.
