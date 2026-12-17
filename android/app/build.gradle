@@ -2,6 +2,21 @@ apply plugin: 'com.android.application'
 apply plugin: 'org.jetbrains.kotlin.android'
 apply plugin: 'org.jetbrains.kotlin.plugin.compose'
 
+def signingValue = { name ->
+    def value = project.findProperty(name) ?: System.getenv(name)
+    return value?.toString()
+}
+def releaseSigning = [
+    storeFile: signingValue('MYAPP_UPLOAD_STORE_FILE'),
+    storePassword: signingValue('MYAPP_UPLOAD_STORE_PASSWORD'),
+    keyAlias: signingValue('MYAPP_UPLOAD_KEY_ALIAS'),
+    keyPassword: signingValue('MYAPP_UPLOAD_KEY_PASSWORD')
+]
+if (gradle.startParameter.taskNames.any { it.toLowerCase().contains('release') } &&
+        releaseSigning.values().any { !it }) {
+    throw new GradleException('Release signing requires all four MYAPP_UPLOAD_* Gradle properties or environment variables.')
+}
+
 android {
     namespace 'com.explorespanish.wonders'
     compileSdk 36
@@ -14,11 +29,11 @@ android {
     }
     signingConfigs {
         release {
-            if (project.hasProperty('MYAPP_UPLOAD_STORE_FILE')) {
-                storeFile file(MYAPP_UPLOAD_STORE_FILE)
-                storePassword MYAPP_UPLOAD_STORE_PASSWORD
-                keyAlias MYAPP_UPLOAD_KEY_ALIAS
-                keyPassword MYAPP_UPLOAD_KEY_PASSWORD
+            if (releaseSigning.values().every { it }) {
+                storeFile file(releaseSigning.storeFile)
+                storePassword releaseSigning.storePassword
+                keyAlias releaseSigning.keyAlias
+                keyPassword releaseSigning.keyPassword
             }
         }
     }

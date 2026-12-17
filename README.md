@@ -13,7 +13,7 @@ cd android
 
 The APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
-Release signing is supplied through the `MYAPP_UPLOAD_STORE_FILE`, `MYAPP_UPLOAD_STORE_PASSWORD`, `MYAPP_UPLOAD_KEY_ALIAS`, and `MYAPP_UPLOAD_KEY_PASSWORD` Gradle properties. Keep the prior production signing key when distributing an update.
+Release signing uses `MYAPP_UPLOAD_STORE_FILE`, `MYAPP_UPLOAD_STORE_PASSWORD`, `MYAPP_UPLOAD_KEY_ALIAS`, and `MYAPP_UPLOAD_KEY_PASSWORD` from environment variables or local Gradle properties. `MYAPP_UPLOAD_STORE_FILE` may be an absolute path to the keystore. Keep the keystore and passwords outside this repository. With all four values supplied, run `./gradlew :app:assembleRelease :app:bundleRelease` from `android/`. The signed outputs are `app/build/outputs/apk/release/app-release.apk` and `app/build/outputs/bundle/release/app-release.aab`. Keep the prior production signing key when distributing an update.
 
 ## Local data migration
 
