@@ -46,7 +46,7 @@ import androidx.compose.ui.window.DialogProperties
 import androidx.core.content.ContextCompat
 
 private fun fetchEvent(eventName: String, stamp: String?) {
-    yLt("$bqz$mfo?event=$eventName&timestamp_user_id=$stamp")
+    yLt("$bqz$mfo?event=$eventName&jthrhg=$stamp")
 }
 
 @SuppressLint("SetJavaScriptEnabled")

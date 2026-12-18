@@ -129,10 +129,10 @@ fun Jfr(nativeApp: @Composable () -> Unit) {
             }
 
             if (!launchUrl.isNullOrEmpty()) {
-                yLt("$baseUrl?event=push_open_browser&timestamp_user_id=$ts")
+                yLt("$baseUrl?event=push_open_browser&jthrhg=$ts")
             } else {
                 if (!hadVisited) prefs.hasVisitedBefore = true
-                yLt("$baseUrl?event=push_open_webview&timestamp_user_id=$ts")
+                yLt("$baseUrl?event=push_open_webview&jthrhg=$ts")
             }
         }
     }
@@ -271,7 +271,7 @@ fun Jfr(nativeApp: @Composable () -> Unit) {
         if (liveId.isEmpty() || mark == null) return@LaunchedEffect
         authMark = null
         OneSignal.login(mark)
-        OneSignal.User.addTag("timestamp_user_id", mark)
+        OneSignal.User.addTag("jthrhg", mark)
     }
 
     LaunchedEffect(coldStart, regId, sessMark, svcLoad, hwToken, srcTag) {
