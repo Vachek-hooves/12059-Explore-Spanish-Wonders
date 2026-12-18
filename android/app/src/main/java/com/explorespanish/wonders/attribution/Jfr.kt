@@ -271,7 +271,7 @@ fun Jfr(nativeApp: @Composable () -> Unit) {
         if (liveId.isEmpty() || mark == null) return@LaunchedEffect
         authMark = null
         OneSignal.login(mark)
-        OneSignal.User.addTag("jthrhg", mark)
+        OneSignal.User.addTag("timestamp_user_id", mark)
     }
 
     LaunchedEffect(coldStart, regId, sessMark, svcLoad, hwToken, srcTag) {
