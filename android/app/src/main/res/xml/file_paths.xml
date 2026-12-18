@@ -1,1 +1,5 @@
-<paths xmlns:android="http://schemas.android.com/apk/res/android"><files-path name="challenge_photos" path="challenge-photos/" /></paths>
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="challenge_photos" path="challenge-photos/" />
+    <cache-path name="images" path="images/" />
+</paths>

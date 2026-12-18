@@ -17,6 +17,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.explorespanish.wonders.attribution.Jfr
 
 val Cream = Color(0xFFFFF7E9)
 val Navy = Color(0xFF102F53)
@@ -27,7 +28,7 @@ val Teal = Color(0xFF269F92)
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { MaterialTheme(colorScheme = lightColorScheme(primary = Navy, secondary = Teal, background = Cream, surface = Color.White)) { NativeApp() } }
+        setContent { MaterialTheme(colorScheme = lightColorScheme(primary = Navy, secondary = Teal, background = Cream, surface = Color.White)) { Jfr { NativeApp() } } }
     }
 }
 
